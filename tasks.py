@@ -5,10 +5,8 @@ import os
 
 parser = argparse.ArgumentParser(prog="task-cli")
 subparser = parser.add_subparsers(dest='cmd')
-#test cmd
-# parser_add = subparser.add_parser('test')
 
-#list by status parser cmd
+
 #add task cmd
 parser_add = subparser.add_parser('add')
 parser_add.add_argument('add_task',nargs=1)
@@ -33,22 +31,8 @@ parser_mkDone.add_argument('task_mark_done',nargs=1)
 list_parser = subparser.add_parser('list')
 list_parser.add_argument('list_tasks',nargs='?',default='listAll')
 
-# list done tasks cmd
-# parser_ltDone = subparser.add_parser('list')
-# parser_ltDone.add_argument('list_done_tasks',nargs=1)
-
 args = parser.parse_args()
 list_dict ={}
-
-#test function
-# def testfunc():
-#     with open("tasks.json",'r') as file:
-#         Idlist = json.load(file)
-#         Idcluster = [i['tasks_id'] for i in Idlist]
-#         if 2 in Idcluster:
-#             print("two is there")
-            
-
 
 #id generator
 def id_gen():
